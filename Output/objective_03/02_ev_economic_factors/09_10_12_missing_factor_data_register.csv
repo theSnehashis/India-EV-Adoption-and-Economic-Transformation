@@ -1,0 +1,6 @@
+﻿Factor,Archive status,Required data
+Electricity tariffs,Not supplied as a dated tariff series,Add state/year tariff data from electricity regulators.
+EV subsidies/incentives,No dated subsidy disbursement/eligibility panel identified,Add scheme-wise subsidy amount or eligible vehicle incentive series.
+Interest rates,No RBI policy/lending-rate time series identified,Add RBI repo rate or vehicle-loan interest-rate series.
+Retail petrol/diesel prices,PDF exists; not parsed into a dated table,Extract city/month price data and document source/units.
+EV transaction prices,Catalogue prices are cross-sectional snapshots,"Add model-year, on-road/transaction prices or price indices."

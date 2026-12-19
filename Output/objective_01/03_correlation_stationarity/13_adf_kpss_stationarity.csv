@@ -1,0 +1,21 @@
+﻿variable,form,test,statistic,p_value,lags,nobs,critical_5pct,decision_5pct
+Diesel,level,ADF,-1.2615584267021989,0.6465708461858339,5,22.0,-3.005425537190083,unit-root not rejected
+Diesel,level,KPSS,0.6431475827711365,0.018713856111714864,3,,0.463,stationarity rejected
+Diesel,first_difference,ADF,0.11829932236337046,0.9672884928647789,4,22.0,-3.005425537190083,unit-root not rejected
+Diesel,first_difference,KPSS,0.3143010522822835,0.1,1,,0.463,stationary not rejected
+Petrol,level,ADF,-1.357246462123499,0.6025925560326327,8,19.0,-3.0312271701414204,unit-root not rejected
+Petrol,level,KPSS,0.7068019961674071,0.012927091257508442,3,,0.463,stationarity rejected
+Petrol,first_difference,ADF,-1.7839922369551786,0.3884375633120174,5,21.0,-3.013097747543462,unit-root not rejected
+Petrol,first_difference,KPSS,0.20700810161966124,0.1,1,,0.463,stationary not rejected
+gdp_usd_billion,level,ADF,1.170402187393864,0.9957748730476481,3,20.0,-3.0216450000000004,unit-root not rejected
+gdp_usd_billion,level,KPSS,0.6979661908443062,0.01373034628688125,3,,0.463,stationarity rejected
+gdp_usd_billion,first_difference,ADF,-2.5061875813361154,0.11397606907210184,5,17.0,-3.0543579727254224,unit-root not rejected
+gdp_usd_billion,first_difference,KPSS,0.3644581686624999,0.09247492730064659,3,,0.463,stationary not rejected
+USD_INR,level,ADF,-1.676453475681613,0.4432833556356327,8,11.0,-3.189368925619835,unit-root not rejected
+USD_INR,level,KPSS,0.7517395513803071,0.01,2,,0.463,stationarity rejected
+USD_INR,first_difference,ADF,-5.434846153047798,2.860754954394303e-06,7,11.0,-3.189368925619835,stationary
+USD_INR,first_difference,KPSS,0.15176766142272813,0.1,1,,0.463,stationary not rejected
+wpi_fuel,level,ADF,0.9031476281655777,0.9931312665437235,2,7.0,-3.477582857142857,unit-root not rejected
+wpi_fuel,level,KPSS,0.27542711791869673,0.1,1,,0.463,stationary not rejected
+wpi_fuel,first_difference,ADF,-2.057690051354751,0.2618642561461508,1,7.0,-3.477582857142857,unit-root not rejected
+wpi_fuel,first_difference,KPSS,0.3313604376255042,0.1,1,,0.463,stationary not rejected

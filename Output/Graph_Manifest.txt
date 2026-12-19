@@ -1,0 +1,116 @@
+FINAL PAPER FIGURES (verified selected set)
+fig01_petrol_diesel_consumption.png <- Output/Paper_Figures/fig01_petrol_diesel_consumption.png
+fig02_petrol_diesel_real_gdp.png <- Output/Paper_Figures/fig02_petrol_diesel_real_gdp.png
+fig03_vehicle_registrations_fuel_types.png <- Output/Paper_Figures/fig03_vehicle_registrations_fuel_types.png
+fig04_ev_adoption_india.png <- Output/Paper_Figures/fig04_ev_adoption_india.png
+fig05_ev_gdp_per_capita_income.png <- Output/Paper_Figures/fig05_ev_gdp_per_capita_income.png
+fig06_post_2022_petrol_diesel_ev_gdp.png <- Output/Paper_Figures/fig06_post_2022_petrol_diesel_ev_gdp.png
+fig07_ev_adoption_scenarios.png <- Output/Paper_Figures/fig07_ev_adoption_scenarios.png
+
+EV India Research - Output Graph Manifest
+=========================================
+
+Objective_01
+------------
+03_petrol_vs_diesel_consumption.png <- Output\objective_01\01_petrol_diesel\05_petrol_diesel_comparison.png
+06_west_bengal_comparison.png <- Output\objective_01\01_petrol_diesel\06_west_bengal_comparison.png
+12_monthly_seasonal_patterns.png <- Output\objective_01\01_petrol_diesel\12_monthly_seasonal_patterns.png
+04_annual_petrol_diesel_growth.png <- Output\objective_01\01_petrol_diesel\14_annual_petrol_diesel_growth.png
+02_historical_diesel_consumption.png <- Output\objective_01\01_petrol_diesel\output_diesel_historical.png
+output_diesel_monthly_trend.png <- Output\objective_01\01_petrol_diesel\output_diesel_monthly_trend.png
+01_historical_petrol_consumption.png <- Output\objective_01\01_petrol_diesel\output_petrol_historical.png
+output_petrol_monthly_trend.png <- Output\objective_01\01_petrol_diesel\output_petrol_monthly_trend.png
+06_petrol_vs_diesel_vs_gdp.png <- Output\objective_01\02_economic_relationship\07_petrol_diesel_gdp_combined.png
+09_petroleum_consumption_vs_retail_fuel_prices.png <- Output\objective_01\02_economic_relationship\09_petroleum_vs_retail_fuel_prices.png
+10_petroleum_consumption_vs_inflation_proxy.png <- Output\objective_01\02_economic_relationship\10_petroleum_vs_inflation_proxy.png
+08_diesel_consumption_vs_gdp.png <- Output\objective_01\02_economic_relationship\output_diesel_gdp.png
+output_diesel_gdp_time_series.png <- Output\objective_01\02_economic_relationship\output_diesel_gdp_time_series.png
+11_diesel_consumption_vs_usd_inr.png <- Output\objective_01\02_economic_relationship\output_diesel_USD_INR.png
+output_diesel_USD_INR_time_series.png <- Output\objective_01\02_economic_relationship\output_diesel_USD_INR_time_series.png
+output_diesel_wpi_fuel.png <- Output\objective_01\02_economic_relationship\output_diesel_wpi_fuel.png
+output_diesel_wpi_fuel_time_series.png <- Output\objective_01\02_economic_relationship\output_diesel_wpi_fuel_time_series.png
+07_petrol_consumption_vs_gdp.png <- Output\objective_01\02_economic_relationship\output_petrol_gdp.png
+output_petrol_gdp_time_series.png <- Output\objective_01\02_economic_relationship\output_petrol_gdp_time_series.png
+11_petrol_consumption_vs_usd_inr.png <- Output\objective_01\02_economic_relationship\output_petrol_USD_INR.png
+output_petrol_USD_INR_time_series.png <- Output\objective_01\02_economic_relationship\output_petrol_USD_INR_time_series.png
+output_petrol_wpi_fuel.png <- Output\objective_01\02_economic_relationship\output_petrol_wpi_fuel.png
+output_petrol_wpi_fuel_time_series.png <- Output\objective_01\02_economic_relationship\output_petrol_wpi_fuel_time_series.png
+13_petroleum_economic_correlation_heatmap.png <- Output\objective_01\03_correlation_stationarity\13_correlation_heatmap.png
+series_Diesel.png <- Output\objective_01\03_correlation_stationarity\series_Diesel.png
+05_historical_gdp_trend.png <- Output\objective_01\03_correlation_stationarity\series_gdp_usd_billion.png
+series_Petrol.png <- Output\objective_01\03_correlation_stationarity\series_Petrol.png
+series_USD_INR.png <- Output\objective_01\03_correlation_stationarity\series_USD_INR.png
+series_wpi_fuel.png <- Output\objective_01\03_correlation_stationarity\series_wpi_fuel.png
+
+Objective_02
+------------
+01_cng_monthly.png <- Output\objective_02\01_fuel_registration\01_cng_monthly.png
+01_diesel_monthly.png <- Output\objective_02\01_fuel_registration\01_diesel_monthly.png
+01_electric_monthly.png <- Output\objective_02\01_fuel_registration\01_electric_monthly.png
+01_hybrid_monthly.png <- Output\objective_02\01_fuel_registration\01_hybrid_monthly.png
+01_petrol_monthly.png <- Output\objective_02\01_fuel_registration\01_petrol_monthly.png
+02_cng_annual.png <- Output\objective_02\01_fuel_registration\02_cng_annual.png
+02_historical_diesel_vehicle_registrations.png <- Output\objective_02\01_fuel_registration\02_diesel_annual.png
+03_historical_ev_vehicle_registrations.png <- Output\objective_02\01_fuel_registration\02_electric_annual.png
+02_hybrid_annual.png <- Output\objective_02\01_fuel_registration\02_hybrid_annual.png
+01_historical_petrol_vehicle_registrations.png <- Output\objective_02\01_fuel_registration\02_petrol_annual.png
+06_annual_fuel_registration_growth.png <- Output\objective_02\01_fuel_registration\03_fuel_category_growth.png
+04_west_bengal_vehicle_category.png <- Output\objective_02\01_fuel_registration\04_west_bengal_vehicle_category.png
+04_petrol_vs_diesel_vs_ev_registrations.png <- Output\objective_02\01_fuel_registration\05_petrol_diesel_ev_registrations.png
+05_petrol_diesel_ev_cng_hybrid_registrations.png <- Output\objective_02\02_fuel_transition\05_petrol_diesel_ev_cng_hybrid_registrations.png
+07_fuel_registration_market_share.png <- Output\objective_02\02_fuel_transition\08_fuel_shares.png
+08_conventional_vs_ev_registrations.png <- Output\objective_02\02_fuel_transition\09_conventional_vs_ev_registrations.png
+09_ev_vs_conventional_growth.png <- Output\objective_02\02_fuel_transition\09_ev_vs_conventional_growth.png
+10_petrol_diesel_patterns.png <- Output\objective_02\02_fuel_transition\10_petrol_diesel_patterns.png
+11_alternative_fuel_share.png <- Output\objective_02\02_fuel_transition\11_alternative_fuel_share.png
+12_ev_category_latest_year.png <- Output\objective_02\02_fuel_transition\12_ev_category_latest_year.png
+12_vehicle_registration_petroleum_correlation_heatmap.png <- Output\objective_02\03_vehicle_petroleum\12_registration_petroleum_correlation_heatmap.png
+09_petrol_registration_vs_petrol_consumption.png <- Output\objective_02\03_vehicle_petroleum\13_petrol_registration_vs_consumption.png
+10_diesel_registration_vs_diesel_consumption.png <- Output\objective_02\03_vehicle_petroleum\14_diesel_registration_vs_consumption.png
+11_ev_vs_diesel_consumption.png <- Output\objective_02\03_vehicle_petroleum\15_ev_vs_diesel_consumption.png
+11_ev_vs_petrol_consumption.png <- Output\objective_02\03_vehicle_petroleum\15_ev_vs_petrol_consumption.png
+16_cng_vs_diesel_consumption.png <- Output\objective_02\03_vehicle_petroleum\16_cng_vs_diesel_consumption.png
+16_cng_vs_petrol_consumption.png <- Output\objective_02\03_vehicle_petroleum\16_cng_vs_petrol_consumption.png
+16_hybrid_vs_diesel_consumption.png <- Output\objective_02\03_vehicle_petroleum\16_hybrid_vs_diesel_consumption.png
+16_hybrid_vs_petrol_consumption.png <- Output\objective_02\03_vehicle_petroleum\16_hybrid_vs_petrol_consumption.png
+17_composite_vehicle_petroleum_bar_graph.png <- Output\objective_02\03_vehicle_petroleum\17_composite_vehicle_petroleum_bar_graph.png
+17_composite_vehicle_registration_bar_chart.png <- Output\objective_02\03_vehicle_petroleum\17_composite_vehicle_registration_bar_chart.png
+17_registration_vs_road_freight_tonne_km_billion_trend.png <- Output\objective_02\04_transport_demand\17_registration_vs_road_freight_tonne_km_billion_trend.png
+17_registration_vs_road_passenger_km_billion_trend.png <- Output\objective_02\04_transport_demand\17_registration_vs_road_passenger_km_billion_trend.png
+17_registrations_vs_road_freight_tonne_km_billion.png <- Output\objective_02\04_transport_demand\17_registrations_vs_road_freight_tonne_km_billion.png
+17_registrations_vs_road_passenger_km_billion.png <- Output\objective_02\04_transport_demand\17_registrations_vs_road_passenger_km_billion.png
+17_wb_commercial_private.png <- Output\objective_02\04_transport_demand\17_wb_commercial_private.png
+
+Objective_03
+------------
+01_historical_ev_adoption.png <- Output\objective_03\01_ev_adoption\01_historical_ev_registrations.png
+02_ev_category_trends.png <- Output\objective_03\01_ev_adoption\02_ev_category_trends.png
+02_ev_adoption_annual_growth.png <- Output\objective_03\01_ev_adoption\03_ev_annual_growth.png
+03_ev_growth_rates.png <- Output\objective_03\01_ev_adoption\03_ev_growth_rates.png
+03_ev_market_penetration.png <- Output\objective_03\01_ev_adoption\04_ev_market_penetration.png
+05_state_comparison.png <- Output\objective_03\01_ev_adoption\05_state_comparison.png
+05_historical_per_capita_income.png <- Output\objective_03\02_ev_economic_factors\05_historical_per_capita_income.png
+06_ev_adoption_vs_gdp_vs_per_capita_income.png <- Output\objective_03\02_ev_economic_factors\06_ev_gdp_per_capita_combined.png
+07_ev_adoption_vs_gdp.png <- Output\objective_03\02_ev_economic_factors\06_ev_vs_gdp_usd_billion.png
+08_ev_adoption_vs_per_capita_income.png <- Output\objective_03\02_ev_economic_factors\06_ev_vs_per_capita_rupees.png
+06A_ev_registrations_vs_gdp_indexed.png <- Output\objective_03\02_ev_economic_factors\06A_ev_registrations_vs_gdp_indexed.png
+06B_ev_registrations_vs_per_capita_income_indexed.png <- Output\objective_03\02_ev_economic_factors\06B_ev_registrations_vs_per_capita_income_indexed.png
+09_ev_vs_gdp_vs_per_capita_income_from_2022.png <- Output\objective_03\02_ev_economic_factors\09_ev_gdp_per_capita_from_2022.png
+10_petrol_vs_diesel_vs_ev_vs_gdp_from_2022.png <- Output\objective_03\02_ev_economic_factors\10_petrol_diesel_ev_gdp_post2022.png
+11_ev_vs_charging_stations.png <- Output\objective_03\02_ev_economic_factors\11_ev_vs_charging_stations.png
+11A_state_wise_operational_charging_stations.png <- Output\objective_03\02_ev_economic_factors\11A_state_wise_operational_charging_stations.png
+11B_state_wise_ev_sales.png <- Output\objective_03\02_ev_economic_factors\11B_state_wise_ev_sales.png
+12_india_real_gdp_growth_2022_2024.png <- Output\objective_03\02_ev_economic_factors\12_india_real_gdp_growth_2022_2024.png
+11_ev_adoption_economic_correlation_heatmap.png <- Output\objective_03\03_ev_econometric_ml\11_ev_economic_correlation_heatmap.png
+12_actual_vs_predicted_ev_adoption.png <- Output\objective_03\03_ev_econometric_ml\12_actual_vs_predicted_ev_adoption.png
+13_ml_model_performance_comparison.png <- Output\objective_03\03_ev_econometric_ml\13_ml_model_performance_comparison.png
+14_feature_importance_of_ev_adoption_factors.png <- Output\objective_03\03_ev_econometric_ml\17_feature_importance.png
+14_shap_feature_importance.png <- Output\objective_03\03_ev_econometric_ml\17_shap_summary.png
+15_future_ev_adoption_low_moderate_high_scenarios.png <- Output\objective_03\04_ev_scenarios\18_19_20_three_scenarios.png
+16_future_petrol_demand_by_ev_scenario.png <- Output\objective_03\05_economic_impact\16_future_petrol_demand_scenario.png
+17_future_diesel_demand_by_ev_scenario.png <- Output\objective_03\05_economic_impact\17_future_diesel_demand_scenario.png
+18_petrol_diesel_history_ev_forecast_2022_2035.png <- Output\objective_03\05_economic_impact\18_petrol_diesel_history_ev_forecast_2022_2035.png
+21_petroleum_displacement.png <- Output\objective_03\05_economic_impact\21_petroleum_displacement.png
+23_ev_electricity_requirement.png <- Output\objective_03\05_economic_impact\23_ev_electricity_requirement.png
+25_household_energy_cost_sensitivity.png <- Output\objective_03\05_economic_impact\25_household_energy_cost_sensitivity.png
+

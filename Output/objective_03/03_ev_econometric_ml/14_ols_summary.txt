@@ -1,0 +1,28 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 log_EV   R-squared:                       0.901
+Model:                            OLS   Adj. R-squared:                  0.862
+Method:                 Least Squares   F-statistic:                     17.21
+Date:                Wed, 16 Dec 2026   Prob (F-statistic):            0.00573
+Time:                        09:53:14   Log-Likelihood:                -5.7028
+No. Observations:                   8   AIC:                             17.41
+Df Residuals:                       5   BIC:                             17.64
+Df Model:                           2                                         
+Covariance Type:                  HC1                                         
+==================================================================================
+                     coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------
+const              5.6334     42.827      0.132      0.895     -78.306      89.572
+log_GDP           22.4486      8.587      2.614      0.009       5.619      39.279
+log_per_capita   -14.3141      8.989     -1.592      0.111     -31.932       3.304
+==============================================================================
+Omnibus:                        0.683   Durbin-Watson:                   1.325
+Prob(Omnibus):                  0.711   Jarque-Bera (JB):                0.046
+Skew:                           0.154   Prob(JB):                        0.977
+Kurtosis:                       2.793   Cond. No.                     9.99e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)
+[2] The condition number is large, 9.99e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

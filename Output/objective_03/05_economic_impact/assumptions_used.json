@@ -1,0 +1,12 @@
+{
+  "annual_km_per_EV": 10000,
+  "petrol_vehicle_share_displaced": 0.6,
+  "diesel_vehicle_share_displaced": 0.4,
+  "petrol_litres_per_100km": 6.0,
+  "diesel_litres_per_100km": 5.0,
+  "ev_kwh_per_100km": 15.0,
+  "petrol_price_inr_per_litre": 100.0,
+  "diesel_price_inr_per_litre": 90.0,
+  "electricity_price_inr_per_kwh": 8.0,
+  "crude_import_dependence_pct": 85.0
+}

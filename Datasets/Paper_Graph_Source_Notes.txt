@@ -1,0 +1,74 @@
+A. PPAC: source_data/ppac_petroleum_original.xlsx is the exact supplied workbook
+   "Domestic Consumption of Petroleum Product in India by PPAC
+   (FY1998-99 to FY2024-25).xlsx". The 324 monthly observations per MS and HSD
+   cover April 1998 to March 2025. For every FY the script verifies all twelve
+   unique product-months, and aggregates 648 MS/HSD rows. The original field
+   label says "Consumption in Metric Tonne", but its numerical scale agrees
+   with thousand metric tonnes (TMT). Specifically FY 2024-25 sums are 40,004
+   and 91,406 respectively, implying 40.004 MMT and 91.406 MMT, close to the
+   official report's 40.01 MMT and 91.41 MMT. These are source workbook sums,
+   not substituted official headline values. Treat the TMT interpretation
+   as strongly corroborated; retain the source-note caveat until the original
+   extraction metadata are confirmed.
+   PPAC Industry Consumption Review, April-March 2024-25:
+   https://ppac.gov.in/download.php?file=menu%2F1745468191_ICR_April-March+2024-25_Final.pdf
+   PPAC source portal: https://ppac.gov.in/consumption/products-wise
+
+B. World Bank: source_data/world_bank_india_economic_indicators.csv is the
+   original WDI data snapshot from the research workspace (access logged
+   15 Dec 2026). India's national accounts are financial-year based, ending
+   31 March; WDI assigns the data to the year containing most months, i.e.
+   FY 2022-23 is labelled 2022. The original source note's claim that all
+   observations are calendar years is superseded by this official metadata.
+   GDP uses constant 2015 US dollars. GNI per capita in current INR is a
+   nominal income proxy, NOT real income per head, GDP per capita, or official
+   Indian per-capita NNI. WDI data may be revised; this package freezes the
+   supplied 15 Dec 2026 snapshot (not a fresh API download).
+   https://databank.worldbank.org/metadataglossary/world-development-indicators/country/IND
+   https://datahelpdesk.worldbank.org/knowledgebase/articles/201203-are-all-wdi-series-on-a-calendar-year-reporting-pe
+   https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=IN
+   https://data.worldbank.org/indicator/NY.GNP.PCAP.CN?locations=IN
+
+C. Figure 03: source_data/vehicle_fuel_registration_original.csv is the original
+   "Fuel type Registration of Vehicles.csv", January 2014 to July 2023.
+   Only FY 2014-15 to 2022-23 has 12 complete months. Petrol, diesel, electric
+   (BOV) are the exact recorded columns. CNG, hybrid and other fuel classes
+   are not included in this teacher-requested comparison. Coverage, portal
+   extraction date and original query filters are unconfirmed, so this is
+   a qualified recorded-registration comparison, NOT a certified all-India
+   VAHAN census. Do not combine it with the separately reported official EV
+   series or claim identical coverage. Before publication, replace or validate
+   this extract via VAHAN with documented all-India and fuel-type filters.
+   https://analytics.parivahan.gov.in/analytics/vahanpublicreport
+
+D. Figures 04-07: source_data/official_vahan_ev_registrations_fy.csv transcribes
+   the official Ministry of Heavy Industries' VAHAN-based figures at their
+   published precision (lakh, 2 decimal places). No fictitious exact counts
+   or interpolations are added. FY 2014-15 through 2018-19 are from PIB release
+   2110244 of 11 Mar 2025; FY 2019-20 to 2024-25 from the later complete/revised
+   PIB release 2237556 of 10 Mar 2026. This avoids the incomplete 2024-25
+   observation in the earlier 11 March 2025 release, and replaces the
+   unidentified EV activity file in the former figures. These are annual
+   registration flows, not sales measured separately or active fleet stock.
+   https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2110244&lang=2&reg=48
+   https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237556&lang=1&reg=1
+   FY 2024-25 is also corroborated by PIB release 2200842 (9 Dec 2025):
+   https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200842&lang=1&reg=6
+
+E. Scenarios: 19.68*(1+g)^(FY_start-2024), g in {0.05,0.10,0.15}, all units
+   lakh registrations, NOT forecasts, estimated emissions/fuel savings, fleet
+   size or government targets. FY 2035-36 (starting April 2035) is 11 annual
+   periods from FY 2024-25, yielding roughly 33.66, 56.15, 91.56 lakh.
+   No synthetic observations have been inserted into historical series.
+
+F. Correlations: the optional aligned_descriptive_correlations.csv recalculates
+   GDP/fuel and GDP/GNI/EV descriptive Pearson correlations on aligned FY
+   observations. Unadjusted p-values assume independent observations; they
+   do not correct for serial correlation. These associations cannot establish
+   causal effects. This is not a replacement for rerunning stationarity and
+   model diagnostics. The original ML dataset and older scenario notebook
+   remain separate and will need updating if reused in the paper.
+
+NOTE FOR THE PAPER: The source snapshots and calculation steps are checked,
+but the actual historical extraction filters for Figure 03 cannot be
+independently verified. No guarantee of absolute data accuracy is made.

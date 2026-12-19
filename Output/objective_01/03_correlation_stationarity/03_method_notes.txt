@@ -1,0 +1,1 @@
+ADF H0: series has a unit root. KPSS H0: series is stationary. Interpret both tests jointly; structural breaks, short samples and trends can affect results. Annual observations may be too few for reliable tests. Test level and first difference, and specify deterministic trend where theory requires it.

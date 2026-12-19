@@ -1,0 +1,7 @@
+Interpretation and data limitations:
+- GDP source is the supplied India_GDP_1960-2022.csv (GDP in US$ billion); verify nominal/real basis and units in original source before causal modelling.
+- Historical Data.csv provides daily USD/INR; annual average is calculated from available dates.
+- The supplied WPI matrix is commodity-level. The script uses the mean of rows whose commodity names match fuel/petroleum terms, if such rows exist; this is a proxy, not retail petrol/diesel price.
+- Retail petrol/diesel prices are in a PDF and are not automatically merged because the PDF may contain location-specific tables/figures. Extract and validate the exact city/period series before price elasticity analysis.
+- No annual all-India CPI inflation or population time series was clearly identified in the supplied files. Census 2011 files are cross-sectional and cannot represent annual population without external interpolation/official estimates.
+- Correlations are descriptive associations, not causal effects. Ensure overlapping years and consistent price bases.

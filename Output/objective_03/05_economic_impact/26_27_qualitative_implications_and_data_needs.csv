@@ -1,0 +1,7 @@
+﻿Impact_dimension,Potential_implication,Additional_data_required
+Energy transition,EV adoption may shift transport energy from liquid fuels to electricity.,"Add grid generation mix, charging load, lifecycle emissions and vehicle-stock data."
+Petroleum dependence,Potential reduction in road-transport petrol/diesel use.,"Add vehicle-km, fuel economy, fleet survival, refinery yields and product trade data."
+Household mobility cost,Potential fuel-versus-electricity operating-cost difference.,"Add state/city tariffs, charging type, vehicle prices, financing, maintenance and annual km."
+EV manufacturing,Potential opportunities in vehicle assembly and components.,"Add production, domestic value added, investment, employment and trade data."
+Battery ecosystem,"Potential opportunities in cell manufacturing, packs, recycling and materials.","Add battery capacity, local-content, imports, recycling and employment series."
+Charging infrastructure,Potential opportunities in public/private charging networks.,"Add charger counts by year, utilisation, capacity, investment and geographic access."

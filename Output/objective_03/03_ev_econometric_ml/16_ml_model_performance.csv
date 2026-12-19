@@ -1,0 +1,4 @@
+﻿Model,Evaluation,Training_Observations_Initially,Test_Observations,MAE,RMSE,R2_log_scale
+Ridge,"Expanding-window, one-step-ahead",4,4,177635.95159605186,308710.1369403392,-1.1850212113040115
+RandomForest,"Expanding-window, one-step-ahead",4,4,82346.89150733751,101416.02140177948,-1.2729187146139824
+ExtraTrees,"Expanding-window, one-step-ahead",4,4,71204.65990669577,91279.58900454626,-0.3766873171751375

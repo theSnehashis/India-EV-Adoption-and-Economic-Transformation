@@ -1,0 +1,13 @@
+relationship,first_FY,last_FY,n,Pearson_r,p_value_unadjusted
+Petrol consumption vs real GDP (levels),1998-99,2024-25,27,0.996534626,1.58621099e-28
+Petrol growth vs real GDP growth,1999-00,2024-25,26,0.656576697,0.000269530763
+Petrol growth vs real GDP growth (exclude FY 2020-21 & 2021-22),1999-00,2024-25,24,0.15212254,0.477947383
+Diesel consumption vs real GDP (levels),1998-99,2024-25,27,0.967293559,2.08089851e-16
+Diesel growth vs real GDP growth,1999-00,2024-25,26,0.670040301,0.000180645103
+Diesel growth vs real GDP growth (exclude FY 2020-21 & 2021-22),1999-00,2024-25,24,0.385626528,0.0627369887
+Official EV registrations vs GDP_real_2015_USD_billion (levels),2014-15,2024-25,11,0.906048394,0.000121902698
+Official EV registrations vs GDP_real_2015_USD_billion (first differences),2015-16,2024-25,10,0.541433467,0.106010149
+Official EV registrations growth vs GDP_real_2015_USD_billion growth,2015-16,2024-25,10,0.414577838,0.233565918
+Official EV registrations vs GNI_per_capita_current_INR (levels),2014-15,2024-25,11,0.93117763,3.11775963e-05
+Official EV registrations vs GNI_per_capita_current_INR (first differences),2015-16,2024-25,10,0.638598379,0.0468891438
+Official EV registrations growth vs GNI_per_capita_current_INR growth,2015-16,2024-25,10,0.318773827,0.369325659

@@ -1,0 +1,16 @@
+PASS objective_01/01_Petrol_Diesel.ipynb 17 image and table displayed
+PASS objective_01/02_Economic_Relationship.ipynb 13 image and table displayed
+PASS objective_02/01_Fuel_Registration.ipynb 17 image and table displayed
+PASS objective_03/01_EV_Adoption.ipynb 7 image and table displayed
+PASS objective_03/01_EV_Adoption.ipynb 11 image and table displayed
+PASS objective_03/02_EV_Economic_Factors.ipynb 7 image and table displayed
+PASS objective_03/02_EV_Economic_Factors.ipynb 17 image and table displayed
+PASS objective_03/04_EV_Scenarios.ipynb 7 image and table displayed
+PASS alias, resolution, prior verified data: 1
+PASS alias, resolution, prior verified data: 2
+PASS alias, resolution, prior verified data: 3
+PASS alias, resolution, prior verified data: 4
+PASS alias, resolution, prior verified data: 5
+PASS alias, resolution, prior verified data: 6
+PASS alias, resolution, prior verified data: 7
+ALL 7 REPLACEMENT CELLS AND COMPANION GROWTH CELL PASSED

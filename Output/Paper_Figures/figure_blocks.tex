@@ -1,0 +1,60 @@
+% Copy individual figure blocks to the appropriate Results subsections.
+% Requires \usepackage{graphicx}. Use the uploaded figures/ directory.
+% Delete the old figure blocks first to avoid duplicate labels.
+% IMPORTANT: update the surrounding numerical results to the revised FY data.
+
+% OBJECTIVE 1 — Petroleum consumption
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig01_petrol_diesel_consumption.png}
+    \caption{Historical petrol and diesel consumption in India, FY 1998--99 to FY 2024--25, using complete financial-year totals from the supplied PPAC workbook. The inferred thousand-metric-tonne scale is corroborated against PPAC's FY 2024--25 Industry Consumption Review and converted to million metric tonnes.}
+    \label{fig:petroleum}
+\end{figure}
+
+% OBJECTIVE 1 — GDP relationship (replaces former scatter plot)
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig02_petrol_diesel_real_gdp.png}
+    \caption{Indexed petrol consumption, diesel consumption and real GDP from FY 1998--99 to FY 2024--25, with FY 1998--99 set to 100. Real GDP is measured in constant 2015 US dollars using the World Bank World Development Indicators. All series are matched by financial year. The trends describe relative co-movement rather than causal effects.}
+    \label{fig:gdp-growth}
+\end{figure}
+
+% OBJECTIVE 2 — Fuel registrations
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig03_vehicle_registrations_fuel_types.png}
+    \caption{Recorded petrol, diesel and electric (BOV) registrations for the complete financial years 2014--15 to 2022--23, displayed on a logarithmic scale. Other fuel types are not included in this comparison. The original registration extract's geographical coverage and filter settings remain unconfirmed.}
+    \label{fig:fuel-registrations}
+\end{figure}
+
+% OBJECTIVE 3 — Historical EV adoption
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig04_ev_adoption_india.png}
+    \caption{Annual electric vehicle registrations in India from FY 2014--15 to FY 2024--25, reported in lakh at the precision published by the Ministry of Heavy Industries through PIB releases dated 11 March 2025 and 10 March 2026, based on the VAHAN portal. The observations represent new registrations rather than the active fleet.}
+    \label{fig:ev}
+\end{figure}
+
+% OBJECTIVE 3 — EV, GDP and per capita income
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig05_ev_gdp_per_capita_income.png}
+    \caption{Financial-year-matched indices of EV registrations, real GDP and nominal GNI per capita from FY 2014--15 to FY 2024--25 (FY 2014--15 = 100). The logarithmic scale accommodates rapid EV growth. GNI per capita in current INR is an income proxy and is not the official Indian per-capita net national income measure.}
+    \label{fig:ev-economy}
+\end{figure}
+
+% OBJECTIVE 3 — Post-2022 comparison
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig06_post_2022_petrol_diesel_ev_gdp.png}
+    \caption{Post-2022 comparison of petrol consumption, diesel consumption, EV registrations and real GDP during three complete financial years, FY 2022--23 to FY 2024--25. Each series is indexed to 100 in FY 2022--23. These descriptive trajectories do not identify a causal effect of EV adoption on GDP or petroleum consumption.}
+    \label{fig:post-2022}
+\end{figure}
+
+% OBJECTIVE 3 — Scenario analysis
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig07_ev_adoption_scenarios.png}
+    \caption{Illustrative annual EV registration scenarios through FY 2035--36, starting from the officially reported FY 2024--25 base of 19.68 lakh registrations and applying constant assumed annual growth rates of 5\%, 10\% and 15\%. The future paths are conditional scenario calculations, not fitted forecasts, active-fleet estimates or policy targets.}
+    \label{fig:scenarios}
+\end{figure}
