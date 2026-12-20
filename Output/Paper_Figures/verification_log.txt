@@ -19,3 +19,5 @@ FINAL TWO FIGURES ADDITION
 PASS Objective 1 / 02_Economic_Relationship.ipynb, cell 22: annual growth graph and table generated.
 PASS Objective 3 / 02_EV_Economic_Factors.ipynb, cell 18: correlation sensitivity graph and table generated.
 PASS Both tables match the previously supplied additional-figure data numerically.
+
+PASS: Objective 2 / 03_Vehicle_Petroleum.ipynb cell 17: nine matched complete FYs, indexed registration and fuel consumption chart and supporting table generated.

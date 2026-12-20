@@ -1,13 +1,17 @@
-# Final additions — manuscript Figures 3 and 7
+# Latest addition — Objective 2, manuscript Figure 5
+
+`Code/objective_02/03_Vehicle_Petroleum.ipynb` — final cell 17 (Python code cell 8). The previous 16 cells were untouched. This cell generates the two-panel indexed registration/consumption comparison, saves the PNG and CSV under Output/Paper_Figures, and displays them. The existing correlation sensitivity code cell remains at Objective 3 cell 18, now numbered Figure 8.
+
+# Final additions — manuscript Figures 3 and 8
 
 Only the two previously empty final code cells were filled in this update. The original seven marked cells, all other notebooks, and all source datasets remain unchanged.
 
 | Final paper figure | Existing notebook | Overall cell (includes Markdown) | Code cell only |
 |---|---|---:|---:|
 | 3 — Annual growth of petrol, diesel and real GDP | Code/objective_01/02_Economic_Relationship.ipynb | 22 | 11 |
-| 7 — Descriptive correlation sensitivity | Code/objective_03/02_EV_Economic_Factors.ipynb | 18 | 9 |
+| 8 — Descriptive correlation sensitivity | Code/objective_03/02_EV_Economic_Factors.ipynb | 18 | 9 |
 
-Search for `PAPER FIGURE 3 — ANNUAL GROWTH` or `PAPER FIGURE 7 — DESCRIPTIVE CORRELATION SENSITIVITY`. Both cells generate their PNG and CSV in the existing Output/Paper_Figures folder and display the results in the notebook. Run the cells individually or Run All in the existing notebooks. The published paper's numbering differs from the original seven graph IDs below. No new notebooks or project directories were introduced.
+Search for `PAPER FIGURE 3 — ANNUAL GROWTH` or `PAPER FIGURE 8 — DESCRIPTIVE CORRELATION SENSITIVITY`. Both cells generate their PNG and CSV in the existing Output/Paper_Figures folder and display the results in the notebook. Run the cells individually or Run All in the existing notebooks. The published paper's numbering differs from the original seven graph IDs below. No new notebooks or project directories were introduced.
 
 ---
 

@@ -1,6 +1,6 @@
-# Latest revision — nine publication graph outputs
+# Latest revision — ten publication graph outputs
 
-Use CELL_REPLACEMENT_GUIDE.md first. The seven original paper figure outputs and the two new figures are in Output/Paper_Figures; the corresponding original objective-folder PNGs and their seven designated notebook cells have also been updated. All FY-aligned graph data and the descriptive correlations are in Output/Paper_Figures/data. Use Code/paper_graphs.py to regenerate the seven original figures. The two new graphs are generated in cell 22 of Objective 1 / 02_Economic_Relationship.ipynb and cell 18 of Objective 3 / 02_EV_Economic_Factors.ipynb. Install requirements via Code/requirements-paper-graphs.txt if necessary.
+Use CELL_REPLACEMENT_GUIDE.md first. The seven original paper figure outputs and the three additional figures are in Output/Paper_Figures; the corresponding original objective-folder PNGs and their seven designated notebook cells have also been updated. All FY-aligned graph data and the descriptive correlations are in Output/Paper_Figures/data. Use Code/paper_graphs.py to regenerate the seven original figures. The two new graphs are generated in cell 22 of Objective 1 / 02_Economic_Relationship.ipynb and cell 18 of Objective 3 / 02_EV_Economic_Factors.ipynb. Install requirements via Code/requirements-paper-graphs.txt if necessary.
 
 The remaining original project materials and results below are retained as legacy research context, not all verified publication outputs. In particular do not use the previous EV proxy series, partial 2024 annual endpoint, old scenario assumptions or stock/flow cost sensitivities as support for the new figures. Read Datasets/Paper_Graph_Source_Notes.txt. Existing narrative/Word report metadata can be stale and must be revised separately. The updated graphs cover India only; the rest of the original project may still include supplementary state diagnostics.
 
@@ -28,7 +28,7 @@ This workspace contains the code, data, notebooks, graph outputs, insight notes,
 | `Code/` | Shared research utilities and scripts for supplemental graphs, data extensions, graph organization, integrated charts, and report generation. |
 | `Datasets/` | Supplied ZIP archives and extracted source data, organized by objective. The supplemental World Bank snapshot and source note are in the Objective 3 dataset folder. |
 | `Output/objective_01/`–`Output/objective_03/` | Notebook outputs, including tables, reports, scenario results, and **95 PNG charts** across the three objectives, with `Output/Graph_Manifest.txt` cataloging the chart paths. |
-| `Output/Paper_Figures/` | Nine paper figure outputs and aligned data tables, including the seven original graph copies. The original 95 objective-folder PNGs are unchanged. |
+| `Output/Paper_Figures/` | Ten paper figure outputs and aligned data tables, including the seven original graph copies. The original 95 objective-folder PNGs are unchanged. |
 | `Insights/` | Three objective-wise Markdown reports with links and interpretations for all 95 output charts, plus this folder's index. |
 | `Research_Objectives_Methodology_and_Graph_Insights.docx` | Compiled research report with objectives, methodology, limitations, and the graph catalogue. |
 | `README_Code_and_Outputs.md` | This project guide. |
@@ -74,3 +74,5 @@ Run these commands from the project root when you need to refresh or rebuild the
 - Some supplied variables—such as dated subsidies, electricity tariffs, interest rates, and historical EV transaction prices—are not available as validated comparable time series in the supplied files. The analyses flag these limitations rather than invent observations.
 
 Read the relevant [insight reports](Insights/README.md), notebook notes, and output assumptions before using results in academic conclusions. No synthetic observations have been added to the supplied datasets.
+
+The additional Objective 2 figure (Figure 5) is generated in cell 17 of `Code/objective_02/03_Vehicle_Petroleum.ipynb`. The prior correlation sensitivity chart is now paper Figure 8.
