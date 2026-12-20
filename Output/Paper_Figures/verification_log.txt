@@ -14,3 +14,8 @@ PASS alias, resolution, prior verified data: 5
 PASS alias, resolution, prior verified data: 6
 PASS alias, resolution, prior verified data: 7
 ALL 7 REPLACEMENT CELLS AND COMPANION GROWTH CELL PASSED
+
+FINAL TWO FIGURES ADDITION
+PASS Objective 1 / 02_Economic_Relationship.ipynb, cell 22: annual growth graph and table generated.
+PASS Objective 3 / 02_EV_Economic_Factors.ipynb, cell 18: correlation sensitivity graph and table generated.
+PASS Both tables match the previously supplied additional-figure data numerically.

@@ -1,6 +1,6 @@
-# Latest revision — seven corrected publication graphs
+# Latest revision — nine publication graph outputs
 
-Use CELL_REPLACEMENT_GUIDE.md first. The corrected seven paper figures are in Output/Paper_Figures; the corresponding original objective-folder PNGs and their seven designated notebook cells have also been updated. All FY-aligned graph data and the descriptive correlations are in Output/Paper_Figures/data. Use Code/paper_graphs.py to regenerate them; Code/Paper_Graph_Cell_Replacements holds copy-paste cell code. Install requirements via Code/requirements-paper-graphs.txt if necessary.
+Use CELL_REPLACEMENT_GUIDE.md first. The seven original paper figure outputs and the two new figures are in Output/Paper_Figures; the corresponding original objective-folder PNGs and their seven designated notebook cells have also been updated. All FY-aligned graph data and the descriptive correlations are in Output/Paper_Figures/data. Use Code/paper_graphs.py to regenerate the seven original figures. The two new graphs are generated in cell 22 of Objective 1 / 02_Economic_Relationship.ipynb and cell 18 of Objective 3 / 02_EV_Economic_Factors.ipynb. Install requirements via Code/requirements-paper-graphs.txt if necessary.
 
 The remaining original project materials and results below are retained as legacy research context, not all verified publication outputs. In particular do not use the previous EV proxy series, partial 2024 annual endpoint, old scenario assumptions or stock/flow cost sensitivities as support for the new figures. Read Datasets/Paper_Graph_Source_Notes.txt. Existing narrative/Word report metadata can be stale and must be revised separately. The updated graphs cover India only; the rest of the original project may still include supplementary state diagnostics.
 
@@ -28,7 +28,7 @@ This workspace contains the code, data, notebooks, graph outputs, insight notes,
 | `Code/` | Shared research utilities and scripts for supplemental graphs, data extensions, graph organization, integrated charts, and report generation. |
 | `Datasets/` | Supplied ZIP archives and extracted source data, organized by objective. The supplemental World Bank snapshot and source note are in the Objective 3 dataset folder. |
 | `Output/objective_01/`–`Output/objective_03/` | Notebook outputs, including tables, reports, scenario results, and **95 PNG charts** across the three objectives, with `Output/Graph_Manifest.txt` cataloging the chart paths. |
-| `Output/Paper_Figures/` | Seven revised paper figures and their aligned data tables; the same seven figures are also saved in their original objective folders. There are 102 PNG files across `Output/` including these separate copies. |
+| `Output/Paper_Figures/` | Nine paper figure outputs and aligned data tables, including the seven original graph copies. The original 95 objective-folder PNGs are unchanged. |
 | `Insights/` | Three objective-wise Markdown reports with links and interpretations for all 95 output charts, plus this folder's index. |
 | `Research_Objectives_Methodology_and_Graph_Insights.docx` | Compiled research report with objectives, methodology, limitations, and the graph catalogue. |
 | `README_Code_and_Outputs.md` | This project guide. |
