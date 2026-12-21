@@ -9,4 +9,4 @@ GDP_real_2015_USD_billion: https://api.worldbank.org/v2/country/IND/indicator/NY
 GDP_real_growth_pct: https://api.worldbank.org/v2/country/IND/indicator/NY.GDP.MKTP.KD.ZG?date=1960:2024&format=json&per_page=1000
 GNI_per_capita_current_INR: https://api.worldbank.org/v2/country/IND/indicator/NY.GNP.PCAP.CN?date=1960:2024&format=json&per_page=1000
 
-World Bank observations are calendar-year data and may be revised by the provider. Do not mix nominal/current-price series with real/constant-price series without identifying the basis.
+Correction (21 Dec 2026): WDI labels these Indian fiscal-year national-accounts observations by the calendar year containing most months of the financial year (year 2024 = FY 2024–25). They may be revised by the provider. See the WDI India country metadata and fiscal-year guidance in Paper_Graph_Source_Notes.txt. Do not mix nominal/current-price series with real/constant-price series without identifying the basis.

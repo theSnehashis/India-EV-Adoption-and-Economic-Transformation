@@ -1,6 +1,16 @@
-# Latest revision — ten publication graph outputs
+# Latest revision — eleven publication graph outputs
 
-Use CELL_REPLACEMENT_GUIDE.md first. The seven original paper figure outputs and the three additional figures are in Output/Paper_Figures; the corresponding original objective-folder PNGs and their seven designated notebook cells have also been updated. All FY-aligned graph data and the descriptive correlations are in Output/Paper_Figures/data. Use Code/paper_graphs.py to regenerate the seven original figures. The two new graphs are generated in cell 22 of Objective 1 / 02_Economic_Relationship.ipynb and cell 18 of Objective 3 / 02_EV_Economic_Factors.ipynb. Install requirements via Code/requirements-paper-graphs.txt if necessary.
+## Current workspace: Python 3.15 and final 11 paper figures
+
+1. Open this extracted project root in VS Code.
+2. Run `.\SETUP_WINDOWS.bat` in PowerShell, or run `py -3.15 -m venv .venv315` followed by `.\.venv315\Scripts\python.exe -m pip install --only-binary=:all: -r requirements.txt`.
+3. Select the `.venv315\Scripts\python.exe` Jupyter kernel, then run the existing notebooks in objective and notebook-number order.
+4. For the paper, run the existing cells marked PAPER FIGURE. They contain the actual Python plot code (no calls to the external publication helper). See CELL_REPLACEMENT_GUIDE.md for exact existing cell numbers.
+
+The final 11 figures use the original research inputs; figure 7 has separate original-unit panels, and the post-2022 petrol/diesel and GDP plots are separate figures 9 and 10. The previous combined chart is retained only in the legacy objective output folder. ARDL/SHAP may legitimately be skipped, as documented.
+
+
+Use CELL_REPLACEMENT_GUIDE.md first. The eleven publication PNGs and their aligned data tables are in Output/Paper_Figures. The ten marked existing Python code cells directly reproduce the eleven plots and output tables; one cell generates figures 9 and 10 separately. No external paper plotting helper is required.
 
 The remaining original project materials and results below are retained as legacy research context, not all verified publication outputs. In particular do not use the previous EV proxy series, partial 2024 annual endpoint, old scenario assumptions or stock/flow cost sensitivities as support for the new figures. Read Datasets/Paper_Graph_Source_Notes.txt. Existing narrative/Word report metadata can be stale and must be revised separately. The updated graphs cover India only; the rest of the original project may still include supplementary state diagnostics.
 
@@ -28,20 +38,14 @@ This workspace contains the code, data, notebooks, graph outputs, insight notes,
 | `Code/` | Shared research utilities and scripts for supplemental graphs, data extensions, graph organization, integrated charts, and report generation. |
 | `Datasets/` | Supplied ZIP archives and extracted source data, organized by objective. The supplemental World Bank snapshot and source note are in the Objective 3 dataset folder. |
 | `Output/objective_01/`–`Output/objective_03/` | Notebook outputs, including tables, reports, scenario results, and **95 PNG charts** across the three objectives, with `Output/Graph_Manifest.txt` cataloging the chart paths. |
-| `Output/Paper_Figures/` | Ten paper figure outputs and aligned data tables, including the seven original graph copies. The original 95 objective-folder PNGs are unchanged. |
+| `Output/Paper_Figures/` | Eleven final paper figure outputs and aligned data tables. Original exploratory charts are retained; the relevant publication aliases have been updated. |
 | `Insights/` | Three objective-wise Markdown reports with links and interpretations for all 95 output charts, plus this folder's index. |
 | `Research_Objectives_Methodology_and_Graph_Insights.docx` | Compiled research report with objectives, methodology, limitations, and the graph catalogue. |
 | `README_Code_and_Outputs.md` | This project guide. |
 
 ## Getting started
 
-Use Python with Jupyter Notebook or JupyterLab. From the project root, install the requirements for the objective(s) you plan to run:
-
-```text
-python -m pip install -r Code/objective_01/requirements.txt
-python -m pip install -r Code/objective_02/requirements.txt
-python -m pip install -r Code/objective_03/requirements.txt
-```
+Use Python 3.15 and the single project environment set up as described above. In VS Code use the .venv315 Python interpreter for all notebooks.
 
 Open a notebook under `Code/objective_01/`, `Code/objective_02/`, or `Code/objective_03/` and run cells from top to bottom. Follow the notebook's Markdown instructions and use the same project environment for all cells. Run Objective 1 before Objective 2 if you want Objective 2 to use the optional petroleum-consumption outputs from Objective 1.
 
@@ -75,4 +79,4 @@ Run these commands from the project root when you need to refresh or rebuild the
 
 Read the relevant [insight reports](Insights/README.md), notebook notes, and output assumptions before using results in academic conclusions. No synthetic observations have been added to the supplied datasets.
 
-The additional Objective 2 figure (Figure 5) is generated in cell 17 of `Code/objective_02/03_Vehicle_Petroleum.ipynb`. The prior correlation sensitivity chart is now paper Figure 8.
+The additional Objective 2 figure (Figure 5) is generated in all-cell 18 of `Code/objective_02/03_Vehicle_Petroleum.ipynb`. The prior correlation sensitivity chart is now paper Figure 8.

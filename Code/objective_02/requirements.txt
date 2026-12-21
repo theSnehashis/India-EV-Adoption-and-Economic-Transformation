@@ -1,6 +1,2 @@
-pandas>=2.0
-numpy>=1.24
-matplotlib>=3.7
-openpyxl>=3.1
-jupyter>=1.0
-notebook>=7.0
+# Common Python 3.15 environment
+-r ../../requirements.txt

@@ -1,0 +1,5 @@
+relationship,first_FY,last_FY,n,Pearson_r,p_value_unadjusted
+Petrol registrations vs consumption (levels),2014-15,2022-23,9,0.154903126,0.690676005
+Petrol registrations vs consumption (first differences),2015-16,2022-23,8,0.929616528,0.000826304274
+Diesel registrations vs consumption (levels),2014-15,2022-23,9,0.339380984,0.371587677
+Diesel registrations vs consumption (first differences),2015-16,2022-23,8,0.941665779,0.000474802634

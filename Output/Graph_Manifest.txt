@@ -1,11 +1,15 @@
-FINAL PAPER FIGURES (verified selected set)
-fig01_petrol_diesel_consumption.png <- Output/Paper_Figures/fig01_petrol_diesel_consumption.png
-fig02_petrol_diesel_real_gdp.png <- Output/Paper_Figures/fig02_petrol_diesel_real_gdp.png
-fig03_vehicle_registrations_fuel_types.png <- Output/Paper_Figures/fig03_vehicle_registrations_fuel_types.png
-fig04_ev_adoption_india.png <- Output/Paper_Figures/fig04_ev_adoption_india.png
-fig05_ev_gdp_per_capita_income.png <- Output/Paper_Figures/fig05_ev_gdp_per_capita_income.png
-fig06_post_2022_petrol_diesel_ev_gdp.png <- Output/Paper_Figures/fig06_post_2022_petrol_diesel_ev_gdp.png
-fig07_ev_adoption_scenarios.png <- Output/Paper_Figures/fig07_ev_adoption_scenarios.png
+FINAL PAPER FIGURES (latest 11-figure manuscript, in order)
+Figure 1: fig01_petrol_diesel_consumption.png <- Output/Paper_Figures/fig01_petrol_diesel_consumption.png
+Figure 2: fig02_petrol_diesel_real_gdp.png <- Output/Paper_Figures/fig02_petrol_diesel_real_gdp.png
+Figure 3: figure_growth.png <- Output/Paper_Figures/figure_growth.png
+Figure 4: fig03_vehicle_registrations_fuel_types.png <- Output/Paper_Figures/fig03_vehicle_registrations_fuel_types.png
+Figure 5: figure_vehicle_petroleum.png <- Output/Paper_Figures/figure_vehicle_petroleum.png
+Figure 6: fig04_ev_adoption_india.png <- Output/Paper_Figures/fig04_ev_adoption_india.png
+Figure 7: fig05_ev_gdp_per_capita_income.png <- Output/Paper_Figures/fig05_ev_gdp_per_capita_income.png
+Figure 8: figure_sensitivity.png <- Output/Paper_Figures/figure_sensitivity.png
+Figure 9: fig06_post_2022_petrol_diesel.png <- Output/Paper_Figures/fig06_post_2022_petrol_diesel.png
+Figure 10: fig06b_post_2022_real_gdp.png <- Output/Paper_Figures/fig06b_post_2022_real_gdp.png
+Figure 11: fig07_ev_adoption_scenarios.png <- Output/Paper_Figures/fig07_ev_adoption_scenarios.png
 
 EV India Research - Output Graph Manifest
 =========================================

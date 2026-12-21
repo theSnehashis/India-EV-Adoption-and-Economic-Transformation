@@ -199,7 +199,7 @@ def merge_registration_petroleum(annual_reg, petroleum):
 def growth_table(df, year_col, value_cols):
     x = df.sort_values(year_col).copy()
     for c in value_cols:
-        x[c + "_growth_pct"] = x[c].pct_change() * 100
+        x[c + "_growth_pct"] = x[c].pct_change(fill_method=None) * 100
     return x
 
 def classify_vehicle_class(label):

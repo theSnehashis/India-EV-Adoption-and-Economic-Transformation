@@ -147,7 +147,7 @@ def national_petrol_diesel():
 
 def add_growth(df, group="fuel", value="quantity_000_mt", date="date"):
     df=df.sort_values([group,date]).copy()
-    df["growth_pct"]=df.groupby(group)[value].pct_change()*100
+    df["growth_pct"]=df.groupby(group)[value].pct_change(fill_method=None)*100
     return df
 
 def wb_gsdp():

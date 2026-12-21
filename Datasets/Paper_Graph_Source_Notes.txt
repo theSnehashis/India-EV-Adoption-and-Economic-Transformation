@@ -1,4 +1,4 @@
-A. PPAC: source_data/ppac_petroleum_original.xlsx is the exact supplied workbook
+A. PPAC: Objective_03_EV_Adoption_and_Economic_Transformation/Domestic Consumption of Petroleum Product in India by PPAC (FY1998-99 to FY2024-25).xlsx is the exact supplied workbook
    "Domestic Consumption of Petroleum Product in India by PPAC
    (FY1998-99 to FY2024-25).xlsx". The 324 monthly observations per MS and HSD
    cover April 1998 to March 2025. For every FY the script verifies all twelve
@@ -14,7 +14,7 @@ A. PPAC: source_data/ppac_petroleum_original.xlsx is the exact supplied workbook
    https://ppac.gov.in/download.php?file=menu%2F1745468191_ICR_April-March+2024-25_Final.pdf
    PPAC source portal: https://ppac.gov.in/consumption/products-wise
 
-B. World Bank: source_data/world_bank_india_economic_indicators.csv is the
+B. World Bank: Objective_03_EV_Adoption_and_Economic_Transformation/World_Bank_India_Economic_Indicators.csv is the
    original WDI data snapshot from the research workspace (access logged
    15 Dec 2026). India's national accounts are financial-year based, ending
    31 March; WDI assigns the data to the year containing most months, i.e.
@@ -29,7 +29,7 @@ B. World Bank: source_data/world_bank_india_economic_indicators.csv is the
    https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=IN
    https://data.worldbank.org/indicator/NY.GNP.PCAP.CN?locations=IN
 
-C. Figure 03: source_data/vehicle_fuel_registration_original.csv is the original
+C. Paper Figures 4 and 5: Objective_03_EV_Adoption_and_Economic_Transformation/Fuel type Registration of Vehicles.csv is the original
    "Fuel type Registration of Vehicles.csv", January 2014 to July 2023.
    Only FY 2014-15 to 2022-23 has 12 complete months. Petrol, diesel, electric
    (BOV) are the exact recorded columns. CNG, hybrid and other fuel classes
@@ -41,7 +41,7 @@ C. Figure 03: source_data/vehicle_fuel_registration_original.csv is the original
    this extract via VAHAN with documented all-India and fuel-type filters.
    https://analytics.parivahan.gov.in/analytics/vahanpublicreport
 
-D. Figures 04-07: source_data/official_vahan_ev_registrations_fy.csv transcribes
+D. Paper Figures 6–11 (where relevant): Objective_03_EV_Adoption_and_Economic_Transformation/Official_VAHAN_EV_Registrations_FY.csv transcribes
    the official Ministry of Heavy Industries' VAHAN-based figures at their
    published precision (lakh, 2 decimal places). No fictitious exact counts
    or interpolations are added. FY 2014-15 through 2018-19 are from PIB release
@@ -70,5 +70,7 @@ F. Correlations: the optional aligned_descriptive_correlations.csv recalculates
    remain separate and will need updating if reused in the paper.
 
 NOTE FOR THE PAPER: The source snapshots and calculation steps are checked,
-but the actual historical extraction filters for Figure 03 cannot be
+but the actual historical extraction filters for paper Figures 4 and 5 cannot be
 independently verified. No guarantee of absolute data accuracy is made.
+
+Final review, 21 Dec 2026: official PPAC Industry Consumption Review FY 2024–25 and the two PIB releases were rechecked; all eleven EV entries agree. World Bank country metadata and fiscal-year reporting rule were rechecked; the frozen WDI CSV remains unchanged (live API data not independently retrieved in this review). Paper numbering and exact plot paths are in CELL_REPLACEMENT_GUIDE.md.

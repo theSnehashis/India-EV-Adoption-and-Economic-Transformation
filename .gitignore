@@ -31,3 +31,6 @@ dist/
 
 # Logs
 *.log
+
+# Local Python 3.15 environment
+.venv315/

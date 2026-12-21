@@ -1,23 +1,48 @@
-PASS objective_01/01_Petrol_Diesel.ipynb 17 image and table displayed
-PASS objective_01/02_Economic_Relationship.ipynb 13 image and table displayed
-PASS objective_02/01_Fuel_Registration.ipynb 17 image and table displayed
-PASS objective_03/01_EV_Adoption.ipynb 7 image and table displayed
-PASS objective_03/01_EV_Adoption.ipynb 11 image and table displayed
-PASS objective_03/02_EV_Economic_Factors.ipynb 7 image and table displayed
-PASS objective_03/02_EV_Economic_Factors.ipynb 17 image and table displayed
-PASS objective_03/04_EV_Scenarios.ipynb 7 image and table displayed
-PASS alias, resolution, prior verified data: 1
-PASS alias, resolution, prior verified data: 2
-PASS alias, resolution, prior verified data: 3
-PASS alias, resolution, prior verified data: 4
-PASS alias, resolution, prior verified data: 5
-PASS alias, resolution, prior verified data: 6
-PASS alias, resolution, prior verified data: 7
-ALL 7 REPLACEMENT CELLS AND COMPANION GROWTH CELL PASSED
+Final paper figure verification — 21 December 2026
+PASS objective_01/01_Petrol_Diesel.ipynb — cell 17: paper figure(s) 1; 2 displayed outputs.
+PASS objective_01/02_Economic_Relationship.ipynb — cell 13: paper figure(s) 2; 2 displayed outputs.
+PASS objective_01/02_Economic_Relationship.ipynb — cell 22: paper figure(s) 3; 2 displayed outputs.
+PASS objective_02/01_Fuel_Registration.ipynb — cell 17: paper figure(s) 4; 2 displayed outputs.
+PASS objective_02/03_Vehicle_Petroleum.ipynb — cell 18: paper figure(s) 5; 2 displayed outputs.
+PASS objective_03/01_EV_Adoption.ipynb — cell 7: paper figure(s) 6; 2 displayed outputs.
+PASS objective_03/02_EV_Economic_Factors.ipynb — cell 7: paper figure(s) 7; 2 displayed outputs.
+PASS objective_03/02_EV_Economic_Factors.ipynb — cell 18: paper figure(s) 8; 2 displayed outputs.
+PASS objective_03/02_EV_Economic_Factors.ipynb — cell 17: paper figure(s) 9 and 10; 3 displayed outputs.
+PASS objective_03/04_EV_Scenarios.ipynb — cell 7: paper figure(s) 11; 2 displayed outputs.
+PASS objective_03/01_EV_Adoption.ipynb — cell 11: companion official annual EV growth.
+PASS Python syntax checks for every code cell in all 13 notebooks.
 
-FINAL TWO FIGURES ADDITION
-PASS Objective 1 / 02_Economic_Relationship.ipynb, cell 22: annual growth graph and table generated.
-PASS Objective 3 / 02_EV_Economic_Factors.ipynb, cell 18: correlation sensitivity graph and table generated.
-PASS Both tables match the previously supplied additional-figure data numerically.
+PASS independent original-row aggregation of 648 fuel observations; 27 complete FYs.
+PASS independent aggregation of registration extract; 9 complete FYs; geography not certified.
+PASS all 11 EV observations match official published PIB tables at two-decimal lakh precision.
+PASS aligned 27 and 11 year WDI snapshot series, indices, percentages, and 16 Table 3 Pearson correlations independently recomputed.
+PASS three FY post-2022 joint observations and all 36 scenario values; final scenario endpoints match manuscript.
+PASS 77 original dataset files byte-identical to original upload (text metadata notes updated only).
+PASS all 11 manuscript PNGs byte-identical to canonical workspace PNGs; PNG integrity checks passed.
+PASS final pdfLaTeX article build; 0 compiler warnings, 0 undefined citations, 0 undefined refs in final log.
+PASS all 11 notebook embedded figure displays match the final canonical PNGs byte-for-byte.
 
-PASS: Objective 2 / 03_Vehicle_Petroleum.ipynb cell 17: nine matched complete FYs, indexed registration and fuel consumption chart and supporting table generated.
+
+PYTHON 3.15 DIRECT-NOTEBOOK CELL VERIFICATION
+Base: user-supplied India-EV-Adoption-and-Economic-Transformation(6).zip. Existing 13 notebooks, original cell positions and Git data retained.
+Python 3.15.3 (Linux x86-64), pandas 3.1.2, numpy 2.5.5, scipy 1.18.1, matplotlib 3.11.2, statsmodels 0.15.0, scikit-learn 1.10.0.
+All 13 notebooks / 118 code cells completed in separate fresh IPython processes from notebook directories (extraction parent contains spaces), zero uncaught errors.
+Code/objective_01/01_Petrol_Diesel.ipynb: PASS (12 code cells)
+Code/objective_01/02_Economic_Relationship.ipynb: PASS (11 code cells)
+Code/objective_01/03_Correlation_Stationarity.ipynb: PASS (10 code cells)
+Code/objective_01/04_Cointegration_ARDL_ECM.ipynb: PASS (9 code cells)
+Code/objective_02/01_Fuel_Registration.ipynb: PASS (9 code cells)
+Code/objective_02/02_Fuel_Transition.ipynb: PASS (8 code cells)
+Code/objective_02/03_Vehicle_Petroleum.ipynb: PASS (9 code cells)
+Code/objective_02/04_Transport_Demand.ipynb: PASS (7 code cells)
+Code/objective_03/01_EV_Adoption.ipynb: PASS (9 code cells)
+Code/objective_03/02_EV_Economic_Factors.ipynb: PASS (9 code cells)
+Code/objective_03/03_EV_Econometric_ML.ipynb: PASS (11 code cells)
+Code/objective_03/04_EV_Scenarios.ipynb: PASS (5 code cells)
+Code/objective_03/05_Economic_Impact.ipynb: PASS (9 code cells)
+Independent execution of each of 10 revised direct plotting cells: PASS, 11 manuscript figures.
+Every one of 12 regenerated publication CSV tables matches the archived previous final manuscript data, with floating point tolerance.
+All original historical dataset bytes unchanged; only two explanatory source notes were revised. Test notebooks did not rewrite any supplied source files.
+The delivered canonical publication PNGs are retained byte-for-byte from the previous final manuscript workspace; the executed notebook previews were rendered with Matplotlib 3.11.2 and may differ in pixels.
+ARDL skipped estimation for insufficient observations; optional SHAP may be skipped if SHAP is absent. Exploratory results are not final manuscript evidence.
+Actual Windows VS Code Jupyter kernel startup not tested; Python code execution was tested on Linux Python 3.15.3.
