@@ -465,7 +465,7 @@ The study examines trends relevant to these goals; it does not directly measure 
 
 Snehashis Dalui and Ankita Kabiraj contributed equally to this work and share first authorship. Madhurima Paul contributed to methodology and visualisation.
 
-**Corresponding Author:** Snehashis Dalui
+**Corresponding Author:** Madhurima Paul
 
 ---
 
