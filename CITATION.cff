@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it using the metadata below.
+title: India EV Adoption and Economic Transformation
+type: software
+authors:
+- family-names: Kabiraj
+  given-names: Ankita
+- family-names: Dalui
+  given-names: Snehashis
+- family-names: Paul
+  given-names: Madhurima
+repository-code: https://github.com/theSnehashis/India-EV-Adoption-and-Economic-Transformation
+url: https://github.com/theSnehashis/India-EV-Adoption-and-Economic-Transformation
+license: MIT
