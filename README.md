@@ -459,8 +459,8 @@ The study examines trends relevant to these goals; it does not directly measure 
 
 | Author | Affiliation |
 | :--- | :--- |
-| Snehashis Dalui | Bhawanipur Global Campus |
 | Ankita Kabiraj | Bhawanipur Global Campus |
+| Snehashis Dalui | Bhawanipur Global Campus |
 | Madhurima Paul | Shoolini University, Himachal Pradesh |
 
 Snehashis Dalui and Ankita Kabiraj contributed equally to this work and share first authorship. Madhurima Paul contributed to methodology and visualisation.
